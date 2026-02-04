@@ -1,0 +1,90 @@
+ticket_id,issue_description,priority,status,resolution_summary
+A1032-YTGH,Unable to access account after password reset request.,High,Resolved,Reset password manually and verified account access with customer.
+C3167-POLK,Requesting license upgrade for business account.,Medium,Closed,License upgraded after verification; confirmation sent to customer.
+G7024-HJUI,Account locked after multiple failed login attempts.,Urgent,Resolved,Unlocked account and reset login credentials for customer.
+I9246-TYUI,Request to update company billing address.,Medium,Resolved,Billing address updated per customer request; confirmation sent.
+K1468-WSXC,Request for assistance with two-factor authentication setup.,Medium,Closed,Provided step-by-step guide and verified successful setup.
+L2579-EDCV,Bug report: Dashboard not loading on mobile devices.,High,Resolved,Escalated to dev team; patch released to fix mobile bug.
+M3680-RFVT,Request to merge two user accounts into one.,Medium,Closed,Accounts merged after verification; user notified.
+R8135-PLKM,"Payment declined, unable to renew subscription.",Urgent,Resolved,Assisted customer with manual payment and renewed subscription.
+T0357-OLKM,Cannot update billing method for account renewal.,Medium,Closed,Updated billing method and confirmed with customer.
+V2579-UKMN,Account suspended after failed payment.,Urgent,Resolved,Restored account and processed payment manually.
+X4791-IKMN,Request for invoice correction on most recent payment.,Medium,Closed,Corrected invoice and sent updated copy to customer.
+A1024-FGHJ,Cannot reset password due to missing security question.,Urgent,Resolved,Reset password and set new security question for customer.
+B2035-YUIO,Request for historical usage report for billing.,Medium,Closed,Generated and emailed customer the requested usage report.
+F6079-QWDF,Issue with account migration to new platform.,High,Resolved,Migrated account and verified successful transfer.
+G7080-BVDF,Cannot access support portal after subscription renewal.,Medium,Closed,Reactivated portal access and verified with customer.
+I9102-NMDF,Bug report: Data not syncing across devices.,High,Resolved,Escalated bug to dev team and issued patch.
+J0113-MKDF,Request to change account email address.,Medium,Closed,Changed email address and confirmed update with customer.
+L2135-JHDF,Account locked after failed password attempts.,Urgent,Resolved,Unlocked account and reset password.
+P6179-OIDF,Issue with invoice not showing correct VAT.,Medium,Closed,Corrected VAT on invoice and sent to customer.
+Q7180-PLDF,Cannot retrieve deleted files from cloud storage.,Urgent,Resolved,Restored deleted files from backup.
+R8191-PLDF,Cannot change payment method for subscription.,Medium,Closed,Payment method changed and confirmed.
+W3246-ZKDF,Request for annual usage statistics for account review.,Medium,Closed,Generated usage statistics and sent to customer.
+C8752-UIXM,Request for license upgrade to enterprise plan. Needs additional seats activated promptly.,Urgent,Resolved,License plan upgraded and additional seats activated after email confirmation.
+F6712-ABCD,Localization issue: Some labels not translated in Arabic version.,High,Resolved,Translation templates updated and missing Arabic labels added.
+H1059-XYNO,"Account suspended after failed payment, needs restoration.",Urgent,Resolved,Account reinstated after payment processed successfully.
+J8765-QWEL,Subscription auto-renewal failed and account downgraded unexpectedly.,Medium,Closed,Renewal processed manually and account privileges restored.
+L3958-JNHB,Requesting invoice for last quarter for business records.,Low,Closed,Invoice issued and sent as requested.
+O6572-RYQW,Minor bug: Profile picture not updating after upload.,Low,Closed,Resolved by clearing cache and updating image on server.
+Q1594-VWEM,Unable to download PDF invoice from account page.,Medium,Resolved,Fixed missing download link and sent invoice as email attachment.
+S9057-GLKO,App crashing occasionally during login for several users.,High,Resolved,Bug identified in login module; patch deployed.
+U4812-ZMTR,Subscription canceled unexpectedly; needs restoration.,High,Resolved,Subscription restored and renewal settings updated.
+V9217-LKFG,Difficulty adding new team members to workspace.,Low,Closed,Team member invitation bug resolved and new users added.
+Y3165-ZXCV,Unable to change language settings from English to French.,Medium,Resolved,Language settings updated and issue fixed in user profile.
+Z8901-WERT,Request to enable two-factor authentication for account.,High,Resolved,Two-factor authentication enabled and instructions sent.
+C7821-WTYU,Unable to add payment method to account after recent update.,Medium,Resolved,Account settings corrected; payment method added successfully.
+D1093-KJHG,App not syncing calendar events after upgrade.,High,Resolved,Sync issue resolved after server patch deployment.
+G9831-ZXCV,Feature request: Add dark mode option for mobile app.,Low,Closed,Feature added to roadmap and user notified.
+I3627-MPOI,"App running slow after latest update, especially on Android devices.",High,Resolved,Performance patch applied and speed optimized for Android.
+K0874-BNML,Invoice amount incorrect for latest payment cycle.,High,Resolved,Invoice corrected and new PDF sent to customer.
+N4018-RTGH,Request to enable recurring payments for annual subscription.,Medium,Resolved,Recurring payment option enabled for customer account.
+O1953-SEWD,Customer unable to open PDF attachments in mobile app.,Low,Closed,Mobile app updated and PDF viewing enabled.
+S8261-JIKL,Unable to change company name in account settings.,High,Resolved,Company name updated in profile and confirmation email sent.
+T8390-PLMO,Payment failed for monthly subscription renewal. Card was recently updated.,Urgent,Resolved,"Payment issue traced to card expiration. Customer updated card, renewal processed successfully."
+R5918-QWER,Error message appears when exporting reports in Excel format. Please check compatibility.,High,Closed,Export function updated to support latest Excel version. Issue resolved in patch release.
+K2754-JLIO,Unable to access premium analytics features after recent upgrade.,High,Resolved,Account permissions reset to enable premium analytics. User confirmed access restored.
+L4983-XSPO,Requesting refund for accidental double payment on last invoice.,Medium,Closed,Refund processed for duplicate payment. Customer notified via email.
+U4832-MNBV,Request for account cancellation due to duplicate subscription.,Low,Closed,Duplicate account cancelled and refund initiated as per customer request.
+D8247-AXCV,Audit log missing for March. Need report for compliance review.,Urgent,Resolved,March audit log manually exported and shared with customer.
+J3952-KLOP,Cannot change password. System says link expired even on immediate use.,High,Resolved,Reset password link reissued and tested. Customer confirmed access.
+E7192-LKJU,Unable to upload profile picture due to image format error.,Low,Closed,Accepted JPEG and PNG formats. Customer notified about supported file types.
+F7632-ASDF,Requesting invoice for last year’s purchases for tax reporting.,Medium,Resolved,Annual invoice compiled and sent to customer via email.
+I8721-PLOK,Bug: Notifications sent twice for every calendar event.,High,Resolved,Duplicate notification bug fixed in backend. Issue will not recur.
+M8124-ZXCV,"Unable to update team member permissions, error message shown.",Medium,Resolved,"Permissions updated and verified, customer confirmed access."
+O2783-EDFG,"User deleted by mistake, need account restored urgently.",Urgent,Resolved,Account restored from backup. Customer notified.
+P7812-GFDS,Requesting guidance on two-factor authentication setup.,Low,Closed,Instructions provided for two-factor authentication setup.
+U3918-POIU,"Payment not processed, invoice remains unpaid after successful transaction.",High,Resolved,"Payment manually processed, invoice marked as paid."
+W1953-HJKL,Cannot download PDF attachments from support portal.,High,Resolved,"PDF download permissions granted, customer confirmed successful access."
+Z1732-MNBG,Request to deactivate account at the end of this billing cycle.,Low,Closed,Account scheduled for deactivation after current billing cycle ends.
+A4921-PLKM,Requesting bulk data export for audit purposes.,Medium,Resolved,Bulk data export created and sent securely to customer.
+D3782-LKJI,Cannot access shared folders with new permissions.,High,Resolved,"Permissions reset for shared folders, access restored."
+E4719-MNBG,Unable to download invoices for previous months.,Low,Closed,"Invoice download enabled, customer notified."
+B3025-YUFR,Unable to access admin dashboard after recent password change.,High,Resolved,Reset password and verified access. Confirmed admin dashboard functionality.
+S1763-MVTP,Feature request: Add two-factor authentication for all users.,Medium,Closed,Request logged for product team. Customer notified of roadmap timeline.
+M4820-ZJUP,Account locked after entering incorrect password multiple times.,Urgent,Resolved,Account unlocked after verifying identity. Password reset link sent.
+D3946-LOPW,Requesting invoice for corporate subscription.,Low,Closed,Invoice generated and sent to registered email address.
+P6240-EJCV,Localization error: Russian language missing on login page.,High,Resolved,Language files updated; confirmed Russian translation now appears.
+G1208-WKDO,"Cannot add new users to team account, error: 'max users exceeded'.",High,Resolved,Removed user cap; confirmed new users can be added.
+A5829-RXSV,Requesting refund for duplicate charges on last invoice.,Low,Closed,Refund processed for duplicate charge; confirmation sent.
+H8362-XFQT,Having trouble with API key regeneration for developer account.,High,Resolved,API key regenerated and emailed to customer.
+J7932-TRDK,App freezes on launch after latest update (v2.4.1).,High,Resolved,App cache cleared; issue resolved. Update patch provided.
+X5124-QYFW,Unable to view account statements for previous quarter.,Medium,Closed,Account statements restored and sent to customer.
+W2918-IKVN,"Cannot reset password, receiving 'invalid link' error.",High,Resolved,Password reset link reissued; verified functionality.
+F3924-VNYC,Requesting information on enterprise plan pricing.,Low,Closed,Provided detailed pricing information; sent follow-up email.
+M8342-WYRE,"License upgrade failed, error code 401.",High,Resolved,License upgrade processed manually; notified customer.
+C2948-KWPE,Requesting documentation for REST API integration.,Low,Closed,Documentation sent to customer by email.
+S2314-FJNC,Request for upgrade to business tier for additional features.,High,Resolved,Business tier upgrade completed; access verified.
+W4513-YKGP,"Cannot activate user account, error 'activation code expired'.",High,Resolved,Activation code reissued; user account activated.
+A8102-VKGL,Cannot activate license for new team member.,High,Resolved,License activation completed; confirmed with customer.
+B8427-FQWY,"Unable to update billing address, changes not saved.",Low,Closed,Billing address updated successfully; customer notified.
+D4021-XWCE,App not syncing calendar events with Google Calendar.,High,Resolved,Fixed Google Calendar integration; sync now successful.
+E3827-QYMC,Cannot update tax information; country dropdown disabled.,Low,Closed,Country dropdown fixed; customer updated tax info.
+B4761-MYDF,Requesting guidance on secure password policies.,Low,Closed,Provided password policy documentation and best practices.
+F9712-QWDK,Cannot update email notification preferences.,Low,Closed,Email preferences updated in system; customer notified.
+Z6307-DRSF,Cannot change workspace name; error 'invalid characters'.,High,Resolved,Workspace name updated; invalid character issue resolved.
+T4923-OPQZ,Unable to access premium account features after subscription renewal. Please assist.,High,Resolved,Account privileges reset and subscription verified. User confirmed full access restored.
+T3501-PLAT,Localized version displays untranslated menu options on dashboard.,Medium,Resolved,Translation patch applied and dashboard menu verified for correct language.
+T2784-XCDE,App crashes when exporting report to PDF. Occurs on latest Android version.,High,Closed,Bug fixed in latest app update. User notified and confirmed resolution.
+T1938-KLQR,Feature request: Add two-factor authentication for enhanced security.,Low,Closed,Request forwarded to product team. User informed about roadmap.
+T4392-EFGH,Email notifications not received for new support tickets.,Medium,Resolved,Notification settings updated and tested. Email delivery confirmed.
